@@ -1,16 +1,59 @@
-# ar_shop
+# AR Shop
 
-A new Flutter project.
+A Flutter app that brings online shopping to life. See products in 3D, spin them around, and place them in your real room using your phone camera.
 
-## Getting Started
+> **Try before you buy — right from your phone.**
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Demo
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+https://github.com/user-attachments/assets/YOUR_VIDEO_ID_HERE
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## About
+
+Online shopping is great, but you never really know how a product looks until it arrives. AR Shop fixes that.
+
+With this app, you can:
+
+- View any product in full 3D
+- Rotate and zoom to see every detail
+- Use your camera to place the product in your actual room
+- Shop with confidence
+
+Built with Flutter. Works on Android and iOS.
+
+---
+
+## Features
+
+| Feature | What it does |
+|---------|--------------|
+| 3D Viewer | Spin products around, zoom in, see every angle |
+| AR Camera | Point your phone and place products in your real space |
+| Dark Mode | Switch between light and dark theme |
+| Clean UI | Simple design with smooth animations |
+| Fast Loading | Quick to open, smooth to use |
+
+---
+
+## Tech Used
+
+| Tool | Purpose |
+|------|---------|
+| Flutter | App framework |
+| Dart | Programming language |
+| model_viewer_plus | Shows 3D models |
+| Camera | AR camera feature |
+| Provider | Manages app state |
+
+---
+
+## Run the App
+
+Clone the project
+
+```bash
+git clone https://github.com/Rameez8513/Augmented-Reality-AR-Shops.git
