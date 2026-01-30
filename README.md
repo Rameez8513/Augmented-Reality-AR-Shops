@@ -8,7 +8,7 @@ A Flutter app that brings online shopping to life. See products in 3D, spin them
 
 ## Demo
 
-https://github.com/user-attachments/assets/YOUR_VIDEO_ID_HERE
+https://github.com/user-attachments/assets/763a5342-3e0b-49a4-9fac-2d176ce0d859
 
 ---
 
